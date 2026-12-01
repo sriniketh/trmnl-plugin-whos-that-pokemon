@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T20:14:44.371169",
+  "timestamp": "2026-12-01T01:35:48.658578",
   "pokemon_data": {
-    "id": "0771",
-    "name": "Pyukumuku",
-    "types": "Water",
-    "species": "Sea Cucumber Pok\u00e9mon",
-    "height": "0.3 m",
+    "id": "0406",
+    "name": "Budew",
+    "types": "Grass, Poison",
+    "species": "Bud Pok\u00e9mon",
+    "height": "0.2 m",
     "weight": "1.2 kg",
-    "abilities": "Innards-Out, Unaware",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png"
+    "abilities": "Natural-Cure, Poison-Point, Leaf-Guard",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png"
   }
 }
