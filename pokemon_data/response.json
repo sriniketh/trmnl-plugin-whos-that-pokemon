@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-01T01:35:48.658578",
+  "timestamp": "2026-12-02T10:32:24.195287",
   "pokemon_data": {
-    "id": "0406",
-    "name": "Budew",
-    "types": "Grass, Poison",
-    "species": "Bud Pok\u00e9mon",
-    "height": "0.2 m",
-    "weight": "1.2 kg",
-    "abilities": "Natural-Cure, Poison-Point, Leaf-Guard",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png"
+    "id": "0828",
+    "name": "Thievul",
+    "types": "Dark",
+    "species": "Fox Pok\u00e9mon",
+    "height": "1.2 m",
+    "weight": "19.9 kg",
+    "abilities": "Run-Away, Unburden, Stakeout",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png"
   }
 }
