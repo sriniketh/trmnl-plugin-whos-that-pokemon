@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-02T10:32:24.195287",
+  "timestamp": "2026-12-03T14:50:50.533110",
   "pokemon_data": {
-    "id": "0828",
-    "name": "Thievul",
-    "types": "Dark",
-    "species": "Fox Pok\u00e9mon",
-    "height": "1.2 m",
-    "weight": "19.9 kg",
-    "abilities": "Run-Away, Unburden, Stakeout",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/828.png"
+    "id": "0867",
+    "name": "Runerigus",
+    "types": "Ground, Ghost",
+    "species": "Grudge Pok\u00e9mon",
+    "height": "1.6 m",
+    "weight": "66.6 kg",
+    "abilities": "Wandering-Spirit",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png"
   }
 }
