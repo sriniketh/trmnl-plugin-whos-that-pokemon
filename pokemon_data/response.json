@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-03T14:50:50.533110",
+  "timestamp": "2026-12-04T20:34:48.392033",
   "pokemon_data": {
-    "id": "0867",
-    "name": "Runerigus",
-    "types": "Ground, Ghost",
-    "species": "Grudge Pok\u00e9mon",
-    "height": "1.6 m",
-    "weight": "66.6 kg",
-    "abilities": "Wandering-Spirit",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png"
+    "id": "0645",
+    "name": "Landorus-Incarnate",
+    "types": "Ground, Flying",
+    "species": "Abundance Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "68.0 kg",
+    "abilities": "Sand-Force, Sheer-Force",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png"
   }
 }
