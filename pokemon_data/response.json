@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T01:41:23.690455",
+  "timestamp": "2026-12-08T23:23:13.665196",
   "pokemon_data": {
-    "id": "0864",
-    "name": "Cursola",
-    "types": "Ghost",
-    "species": "Coral Pok\u00e9mon",
-    "height": "1.0 m",
-    "weight": "0.4 kg",
-    "abilities": "Weak-Armor, Perish-Body",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png"
+    "id": "0714",
+    "name": "Noibat",
+    "types": "Flying, Dragon",
+    "species": "Sound Wave Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "8.0 kg",
+    "abilities": "Frisk, Infiltrator, Telepathy",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png"
   }
 }
