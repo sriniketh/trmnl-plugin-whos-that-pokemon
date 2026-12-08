@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T20:12:20.499202",
+  "timestamp": "2026-12-08T01:41:23.690455",
   "pokemon_data": {
-    "id": "1015",
-    "name": "Munkidori",
-    "types": "Poison, Psychic",
-    "species": "Retainer Pok\u00e9mon",
+    "id": "0864",
+    "name": "Cursola",
+    "types": "Ghost",
+    "species": "Coral Pok\u00e9mon",
     "height": "1.0 m",
-    "weight": "12.2 kg",
-    "abilities": "Toxic-Chain, Frisk",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1015.png"
+    "weight": "0.4 kg",
+    "abilities": "Weak-Armor, Perish-Body",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/864.png"
   }
 }
