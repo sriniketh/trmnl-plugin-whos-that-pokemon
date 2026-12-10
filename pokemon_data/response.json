@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T23:23:13.665196",
+  "timestamp": "2026-12-10T02:43:23.439582",
   "pokemon_data": {
-    "id": "0714",
-    "name": "Noibat",
-    "types": "Flying, Dragon",
-    "species": "Sound Wave Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "8.0 kg",
-    "abilities": "Frisk, Infiltrator, Telepathy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/714.png"
+    "id": "0204",
+    "name": "Pineco",
+    "types": "Bug",
+    "species": "Bagworm Pok\u00e9mon",
+    "height": "0.6 m",
+    "weight": "7.2 kg",
+    "abilities": "Sturdy, Overcoat",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/204.png"
   }
 }
