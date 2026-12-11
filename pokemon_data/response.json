@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-10T02:43:23.439582",
+  "timestamp": "2026-12-11T05:37:40.053728",
   "pokemon_data": {
-    "id": "0204",
-    "name": "Pineco",
+    "id": "0665",
+    "name": "Spewpa",
     "types": "Bug",
-    "species": "Bagworm Pok\u00e9mon",
-    "height": "0.6 m",
-    "weight": "7.2 kg",
-    "abilities": "Sturdy, Overcoat",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/204.png"
+    "species": "Scatterdust Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "8.4 kg",
+    "abilities": "Shed-Skin, Friend-Guard",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png"
   }
 }
