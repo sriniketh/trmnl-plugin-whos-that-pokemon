@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-11T05:37:40.053728",
+  "timestamp": "2026-12-12T05:35:48.652041",
   "pokemon_data": {
-    "id": "0665",
-    "name": "Spewpa",
-    "types": "Bug",
-    "species": "Scatterdust Pok\u00e9mon",
+    "id": "0422",
+    "name": "Shellos",
+    "types": "Water",
+    "species": "Sea Slug Pok\u00e9mon",
     "height": "0.3 m",
-    "weight": "8.4 kg",
-    "abilities": "Shed-Skin, Friend-Guard",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/665.png"
+    "weight": "6.3 kg",
+    "abilities": "Sticky-Hold, Storm-Drain, Sand-Force",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png"
   }
 }
