@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-12T05:35:48.652041",
+  "timestamp": "2026-12-13T04:09:30.493825",
   "pokemon_data": {
-    "id": "0422",
-    "name": "Shellos",
+    "id": "0419",
+    "name": "Floatzel",
     "types": "Water",
-    "species": "Sea Slug Pok\u00e9mon",
-    "height": "0.3 m",
-    "weight": "6.3 kg",
-    "abilities": "Sticky-Hold, Storm-Drain, Sand-Force",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/422.png"
+    "species": "Sea Weasel Pok\u00e9mon",
+    "height": "1.1 m",
+    "weight": "33.5 kg",
+    "abilities": "Swift-Swim, Water-Veil",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/419.png"
   }
 }
