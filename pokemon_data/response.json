@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-13T04:09:30.493825",
+  "timestamp": "2026-12-14T03:34:57.998396",
   "pokemon_data": {
-    "id": "0419",
-    "name": "Floatzel",
-    "types": "Water",
-    "species": "Sea Weasel Pok\u00e9mon",
-    "height": "1.1 m",
-    "weight": "33.5 kg",
-    "abilities": "Swift-Swim, Water-Veil",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/419.png"
+    "id": "0555",
+    "name": "Darmanitan-Standard",
+    "types": "Fire",
+    "species": "Blazing Pok\u00e9mon",
+    "height": "1.3 m",
+    "weight": "92.9 kg",
+    "abilities": "Sheer-Force, Zen-Mode",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/555.png"
   }
 }
