@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-16T20:55:48.010133",
+  "timestamp": "2026-12-17T17:49:14.759672",
   "pokemon_data": {
-    "id": "0587",
-    "name": "Emolga",
-    "types": "Electric, Flying",
-    "species": "Sky Squirrel Pok\u00e9mon",
-    "height": "0.4 m",
-    "weight": "5.0 kg",
-    "abilities": "Static, Motor-Drive",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png"
+    "id": "1025",
+    "name": "Pecharunt",
+    "types": "Poison, Ghost",
+    "species": "Subjugation Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "0.3 kg",
+    "abilities": "Poison-Puppeteer",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1025.png"
   }
 }
