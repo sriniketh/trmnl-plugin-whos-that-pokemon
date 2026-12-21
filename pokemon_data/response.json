@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T17:04:33.829163",
+  "timestamp": "2026-12-21T20:57:10.201087",
   "pokemon_data": {
-    "id": "0628",
-    "name": "Braviary",
-    "types": "Normal, Flying",
-    "species": "Valiant Pok\u00e9mon",
-    "height": "1.5 m",
-    "weight": "41.0 kg",
-    "abilities": "Keen-Eye, Sheer-Force, Defiant",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/628.png"
+    "id": "0727",
+    "name": "Incineroar",
+    "types": "Fire, Dark",
+    "species": "Heel Pok\u00e9mon",
+    "height": "1.8 m",
+    "weight": "83.0 kg",
+    "abilities": "Blaze, Intimidate",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png"
   }
 }
