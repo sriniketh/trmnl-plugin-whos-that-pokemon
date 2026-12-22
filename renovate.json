@@ -1,5 +1,14 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "mode": "full"
+  "mode": "full",
+  "packageRules": [
+    {
+      "description": "Auto-merge dependency update PRs once all CI checks pass. Renovate does the merge itself (platformAutomerge: false) because main has no required status checks for GitHub auto-merge to wait on",
+      "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest"],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": false
+    }
+  ]
 }
