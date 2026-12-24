@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-23T18:51:59.555541",
+  "timestamp": "2026-12-24T18:32:33.104017",
   "pokemon_data": {
-    "id": "0008",
-    "name": "Wartortle",
-    "types": "Water",
-    "species": "Turtle Pok\u00e9mon",
-    "height": "1.0 m",
-    "weight": "22.5 kg",
-    "abilities": "Torrent, Rain-Dish",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png"
+    "id": "0956",
+    "name": "Espathra",
+    "types": "Psychic",
+    "species": "Ostrich Pok\u00e9mon",
+    "height": "1.9 m",
+    "weight": "90.0 kg",
+    "abilities": "Opportunist, Frisk, Speed-Boost",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png"
   }
 }
