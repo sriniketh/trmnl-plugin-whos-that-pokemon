@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T18:32:33.104017",
+  "timestamp": "2026-12-25T18:34:01.914647",
   "pokemon_data": {
-    "id": "0956",
-    "name": "Espathra",
-    "types": "Psychic",
-    "species": "Ostrich Pok\u00e9mon",
-    "height": "1.9 m",
-    "weight": "90.0 kg",
-    "abilities": "Opportunist, Frisk, Speed-Boost",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png"
+    "id": "0124",
+    "name": "Jynx",
+    "types": "Ice, Psychic",
+    "species": "Human Shape Pok\u00e9mon",
+    "height": "1.4 m",
+    "weight": "40.6 kg",
+    "abilities": "Oblivious, Forewarn, Dry-Skin",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/124.png"
   }
 }
