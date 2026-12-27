@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-26T17:32:30.924366",
+  "timestamp": "2026-12-27T17:55:23.031309",
   "pokemon_data": {
-    "id": "0971",
-    "name": "Greavard",
-    "types": "Ghost",
-    "species": "Ghost Dog Pok\u00e9mon",
-    "height": "0.6 m",
-    "weight": "35.0 kg",
-    "abilities": "Pickup, Fluffy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png"
+    "id": "0663",
+    "name": "Talonflame",
+    "types": "Fire, Flying",
+    "species": "Scorching Pok\u00e9mon",
+    "height": "1.2 m",
+    "weight": "24.5 kg",
+    "abilities": "Flame-Body, Gale-Wings",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png"
   }
 }
