@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T22:12:49.497213",
+  "timestamp": "2026-12-29T19:47:20.826932",
   "pokemon_data": {
-    "id": "0270",
-    "name": "Lotad",
-    "types": "Water, Grass",
-    "species": "Water Weed Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "2.6 kg",
-    "abilities": "Swift-Swim, Rain-Dish, Own-Tempo",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png"
+    "id": "0945",
+    "name": "Grafaiai",
+    "types": "Poison, Normal",
+    "species": "Toxic Monkey Pok\u00e9mon",
+    "height": "0.7 m",
+    "weight": "27.2 kg",
+    "abilities": "Unburden, Poison-Touch, Prankster",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/945.png"
   }
 }
