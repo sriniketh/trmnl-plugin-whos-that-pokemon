@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-31T19:41:28.320854",
+  "timestamp": "2027-01-01T19:39:27.411417",
   "pokemon_data": {
-    "id": "0977",
-    "name": "Dondozo",
-    "types": "Water",
-    "species": "Big Catfish Pok\u00e9mon",
-    "height": "12.0 m",
-    "weight": "220.0 kg",
-    "abilities": "Unaware, Oblivious, Water-Veil",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png"
+    "id": "0046",
+    "name": "Paras",
+    "types": "Bug, Grass",
+    "species": "Mushroom Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "5.4 kg",
+    "abilities": "Effect-Spore, Dry-Skin, Damp",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png"
   }
 }
